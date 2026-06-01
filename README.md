@@ -27,3 +27,11 @@ cp -r clone-website ~/.claude/skills/
 |-------|-------------|
 | [clone-website](./clone-website/) | Reverse-engineer and clone websites |
 | [ecom-ads-skill](./ecom-ads-skill/) | Generate e-commerce ad creatives for Facebook/Instagram |
+
+## References
+
+Tools and apps worth knowing about (not Claude skills, but related):
+
+| Name | Link | Description |
+|------|------|-------------|
+| OpenClicky | [jasonkneen/openclicky](https://github.com/jasonkneen/openclicky) | Native macOS menu-bar AI companion with voice, screen-awareness, agent spawning, and computer-use |
