@@ -29,6 +29,7 @@ cp -r clone-website ~/.claude/skills/
 | [ecom-ads-skill](./ecom-ads-skill/) | Generate e-commerce ad creatives for Facebook/Instagram |
 | [self-improving-agent](./self-improving-agent/) | Log errors, corrections, and knowledge gaps; promotes learnings to CLAUDE.md |
 | [instagram-thread-carousel](./instagram-thread-carousel/) | Turn a text thread into Instagram carousel slide images styled like tweet screenshots |
+| [x-poster](./x-poster/) | Post to X (Twitter) via the official API using OAuth 1.0a — no browser needed |
 
 ## References
 

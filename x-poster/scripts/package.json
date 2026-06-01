@@ -1,0 +1,9 @@
+{
+  "name": "x-poster",
+  "version": "1.0.0",
+  "description": "Post to X (Twitter) via Claude Code",
+  "main": "post.js",
+  "dependencies": {
+    "twitter-api-v2": "^1.17.0"
+  }
+}
