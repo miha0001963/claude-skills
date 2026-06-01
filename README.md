@@ -27,6 +27,7 @@ cp -r clone-website ~/.claude/skills/
 |-------|-------------|
 | [clone-website](./clone-website/) | Reverse-engineer and clone websites |
 | [ecom-ads-skill](./ecom-ads-skill/) | Generate e-commerce ad creatives for Facebook/Instagram |
+| [self-improving-agent](./self-improving-agent/) | Log errors, corrections, and knowledge gaps; promotes learnings to CLAUDE.md |
 
 ## References
 
